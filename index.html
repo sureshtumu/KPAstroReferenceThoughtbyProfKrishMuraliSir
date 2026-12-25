@@ -92,7 +92,7 @@ mark{background:var(--gold);color:#1a1a2e;border-radius:3px;padding:0 2px}
  tr,li,.card,.call,.open{break-inside:avoid}
 }
 .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.path{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px;counter-reset:p}.path a{counter-increment:p;display:flex;align-items:center;gap:8px;background:var(--panel2);border:1px solid var(--line);border-radius:999px;padding:7px 14px 7px 8px;color:var(--text);font-size:15px}.path a:before{content:counter(p);display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;background:var(--gold);color:#1a1a2e;font-weight:800;font-size:13px}.path a:hover{border-color:var(--teal);text-decoration:none}.ed{display:inline-block;margin:8px 0 0;padding:4px 10px;border-radius:6px;font-size:13px;font-weight:700;letter-spacing:.04em}.ed.ref{background:#b3261e;color:#fff}.ed.pub{background:var(--panel2);color:var(--mute);border:1px solid var(--line)}h2 .n{color:var(--mute);font-weight:500;font-size:.75em;margin-left:8px}@media(max-width:860px){.tw table{min-width:520px}.tw table.two{min-width:0}}@media print{.tw{overflow:visible}.tw table{min-width:0}}</style></head><body>
-<div id="top"><button id="menuBtn" class="tb" aria-label="Menu">☰</button><button id="backBtn" class="tb" title="Back to the page you were on">← Back</button><a id="homeBtn" class="tb" href="#home" title="Home page">⌂ Home</a><a class="brand" href="#home">KP Master Guide<small>v0.5</small></a><input id="q" type="search" placeholder="Search: 7 = 6, Punarpoo, visa, Badhaka…" autocomplete="off"><span class="quick"><a class="tb" href="#Q-00">Questions</a><a class="tb" href="#E-01">Equations</a><a class="tb" href="#T-04">Retrograde dates</a><a class="tb" href="#L-01">Glossary</a></span></div>
+<div id="top"><button id="menuBtn" class="tb" aria-label="Menu">☰</button><button id="backBtn" class="tb" title="Back to the page you were on">← Back</button><a id="homeBtn" class="tb" href="#home" title="Home page">⌂ Home</a><a class="brand" href="#home">KP Master Guide<small>v0.8</small></a><input id="q" type="search" placeholder="Search: 7 = 6, Punarpoo, visa, retrograde…" autocomplete="off"><span class="quick"><a class="tb" href="#Q-00">Questions</a><a class="tb" href="#E-01">Equations</a><a class="tb" href="#T-04">Retrograde dates</a><a class="tb" href="#L-01">Glossary</a></span></div>
 <div id="wrap"><nav id="nav"></nav><main id="main"></main></div>
 <button id="topBtn" title="Back to the top of this page">↑ Top</button><div id="pop"></div><div id="print"></div>
 <script type="text/plain" id="src">
@@ -126,8 +126,6 @@ Afflicted | Activating 6, 8 or 12.
 Benefic, malefic | By the house of the planet's sub lord. For periods only.
 Barren signs | Aries, Gemini, Leo, Virgo.
 Fruitful star | A star whose lord signifies the matter's good houses. Used for the Sun–Moon timing table.
-Maraka | Houses 2 and 7.
-Badhaka | 11th, 9th or 7th, for a movable, fixed or dual Lagna.
 Punarpoo | A Moon–Saturn link that delays marriage until about 33 unless the Sun cancels it.
 Oddity | An out-of-the-ordinary love or marriage, shown by Saturn on the CSL.
 Duality | A Mercury or Jupiter signature on the CSL. Needed for a second marriage.
@@ -139,7 +137,7 @@ Ruling Planets | The seven lords of the moment of judgement. For timing only.
 Fortuna | Lagna + Moon − Sun. Used to choose a good day.
 BTR | Birth-time rectification.
 KPDP | The ten-step marriage-matching method.
-Prediction Analysis | The app's chain view for a cusp. Read it in the app's order.
+Prediction Analysis | The chain view for a cusp in KP software. Read it in the order shown.
 Retrograde gate | A period lord, or its star lord, direct at birth gives nothing while retrograde in transit.
 Rotated chart | The same chart renumbered from a relative's or an object's house.
 
@@ -151,7 +149,7 @@ C Planets propose. The Cuspal Sub Lord disposes. The Dasha delivers.
 K
 Unequal houses :: KP uses Placidus cusps. A house can be more or less than 30°, and two cusps can fall in one sign.
 The star is supreme :: A planet is the tenant of its star. It gives the results of its star lord.
-The sub lord decides :: KSK found the sub lord to explain twins. The sub lord of the primary cusp promises or denies the event.
+The sub lord decides :: The sub lord was found to explain twins. The sub lord of the primary cusp promises or denies the event.
 No planet is good or bad :: Rahu or Saturn can give the best results, Jupiter the worst. Only the chart decides.
 The chart is a photograph :: It is not a movie. Retrograde never reverses the orb.
 Deposition beats ownership :: Where a planet sits matters more than what it owns.
@@ -198,11 +196,11 @@ F
 > L-13
 
 @L-05 | learn | What a sign tells you | The sign is read only for nature: modality, element, barren or not, duality.
-# Modality, and the Badhaka house it sets
-T Modality | Signs | Badhaka
-Movable (Chara) | Aries, Cancer, Libra, Capricorn | 11th
-Fixed (Sthira) | Taurus, Leo, Scorpio, Aquarius | 9th
-Dual (Ubhaya) | Gemini, Virgo, Sagittarius, Pisces | 7th
+# Modality
+T Modality | Signs
+Movable (Chara) | Aries, Cancer, Libra, Capricorn
+Fixed (Sthira) | Taurus, Leo, Scorpio, Aquarius
+Dual (Ubhaya) | Gemini, Virgo, Sagittarius, Pisces
 
 P Remember only that Aries is movable. The order then cycles movable, fixed, dual.
 # Element
@@ -215,17 +213,13 @@ Water | Cancer, Scorpio, Pisces
 # Barren signs
 C Aries, Gemini, Leo, Virgo are barren. All other signs can give.
 P Barren signs matter for marriage and childbirth. If the CSL and its star lord are both in barren signs, the matter is denied.
-# Fixed for every chart
-T -
-Maraka houses | 2 and 7.
-Dual Lagna | The 7th is Badhaka, so the effective Maraka is the 2nd only.
 
 F 
-> P-04 D-06
+> P-04
 
 @L-06 | learn | Twelve cusps: what each CSL answers | Pick the cusp from the question. Its sub lord is the CSL you read.
 T CSL | Read it for
-1st | Longevity, immunity, personality, personal luck and success
+1st | Immunity, personality, personal luck and success
 2nd | Rich or poor, assets, wealth, speech, family
 3rd | Mindset, memory, competitive exams, short travel, younger sibling, father-in-law
 4th | Mother, school education, property, vehicle, homeland
@@ -249,14 +243,14 @@ Non-improving :: 4, 5, 7, 8, 9, 12
 Afflicted :: 6, 8, 12
 
 T Matter | Favourable houses
-Income | 2, 3, 6, 10, 11 (2, 6, 11 most important)
+Income | 2, 6, 11. Other houses show only the source.
 Disease | 6, 8, 12
 Cure | 5, 11 (plus 3 and 9 for prevention and control)
 Marriage | 2, 7, 11
 Childbirth | 2, 5, 11
 Travel | 3, 9, 12
-House | 2, 4, 11
-Vehicle | 2, 4, 9, 11
+House | 2, 4, 6, 11
+Vehicle | 2, 4, 6, 9, 11 (9 is a must)
 
 # Three things to say about 6, 8 and 12
 T -
@@ -266,7 +260,7 @@ Scope | A reading holds only for the matter judged. The same house is good for o
 
 # The 5th is a maximiser
 P 5 with 2, 3, 6, 10, 11 gives huge wealth. 5 with 8, 9, 12 gives huge poverty.
-O Two lists are in use for these rows. House: 2, 4, 11 here, and 2, 4, 6, 11 on the question table. Vehicle: 2, 4, 9, 11 here, and 2, 4, 6, 9, 11 with the 9th a must. See [[B-01]].
+P Older, shorter lists exist for the house and the vehicle. The lists above are the ones in force.
 F 
 > Q-00 B-01
 
@@ -291,7 +285,7 @@ Retrograde | Makes no difference to the orb.
 Vacant sign | No cusp in the planet's sign means no orb. It gives the house that began earlier.
 
 P Example. Sun at Leo 17°57′, 6th cusp at Leo 19°55′. Sun + 6°40′ reaches the cusp, so the Sun is in the 6th.
-P In practice you read the app's "Occupies" column and the ABCD grid. They already apply the orb.
+P In practice you read the "Occupies" column of your KP software and the ABCD grid. They already apply the orb.
 F 
 > L-09
 
@@ -339,7 +333,7 @@ L4 | The planet itself owns the house. Weakest.
 P Each house is shown once, at its strongest level. A planet in its own star shows L1.
 C Strength is for judging periods. It is not used to judge the promise.
 P Untenanted means no planet sits in any of the planet's three stars.
-O The exact ranking order inside L1 to L4 is read from the app's table. The principle is "all deposition first, then ownership".
+P Every deposition ranks before any ownership: L1 and L2 are depositions, L3 and L4 ownership.
 F 
 > L-11 C-04
 
@@ -359,7 +353,8 @@ The chain stops at a star lord. :: Never step on to the star lord's star lord.
 # Writing the equation
 P 7th CSL Venus, in the star of Mercury, Mercury deposited in 11 and owning 2 and 7: 7 = 11 (2, 7). Branches and the sub lord go on the next lines as qualifiers.
 # Rahu or Ketu as the CSL
-P Read in this order: its conjoined planet, then its star lord, then its opposition, and the sign lord only as a last resort.
+P A node stands for one planet, the first found in this order: a planet conjoined with it (the closest wins); its star lord; a planet opposing it (the other node alone does not count); the sign lord, last. Stop at that planet: read the house it sits in and the houses it owns, and go no further.
+P The sign lord of a node is added by hand. KP software does not work it out. A node in the star of a physical planet does not take the sign lord. When both nodes are in nodes' stars and nothing is conjoined, read the star-lord node's house first, then the sign lord in full: where it sits, then what it owns.
 # The sub lord gives the nature, not the result
 P For the 7th CSL: Saturn points to an age gap, Rahu to lower social status, Ketu to another religion.
 F 
@@ -368,7 +363,7 @@ F
 @L-12 | learn | Benefic, malefic, afflicted | Two separate tests. Both are for periods only, never for the promise.
 T Test | Rule
 Benefic or malefic | Look at the house of the planet's sub lord. In 1, 2, 3, 6, 10, 11 it is benefic. In 4, 5, 7, 8, 9, 12 it is malefic.
-Afflicted | The planet activates 6, 8 or 12 anywhere in its ABCD.
+Afflicted | The planet activates 6, 8 or 12 anywhere in its ABCD. Through ownership only (C or D) it is mild.
 
 # Read the two together
 T Nature | Unafflicted | Afflicted
@@ -440,7 +435,7 @@ F
 @C-01 | chart | Read a chart: the checklist | Will it happen? When? Never answer the second before the first.
 K
 1. Will it happen? :: The Cuspal Sub Lord of the matter's primary cusp. Its star lord's houses are the promise.
-2. When? :: Ruling Planets, plus Dasa and Bhukti, plus the transits of the Sun, Moon and Lagna.
+2. When? :: The Dasa, Bhukti and Antara. The window is told as a span of months, never a day.
 
 C If the CSL does not promise the event, no period can give it.
 # The order of work never changes
@@ -450,15 +445,15 @@ Cusp. :: Name the primary cusp and its good and bad houses from [[Q-00]].
 Gate. :: Read the primary cusp's CSL through its star lord. This gives Yes or No. See [[C-02]] and [[L-11]].
 House group. :: Take the whole group of the matter, never only the main house. See [[L-07]].
 Dasa permits. :: The running Dasa must not strongly deny the matter. See [[C-04]].
-Bhukti, Antara, Sukshma. :: Each must bring the event houses at L1 or L2. In a Prashna read top-down from the Moon. See [[T-01]] and [[L-10]].
-Ruling Planets :: pick the day, and the Lagna the hour. See [[C-06]] and [[C-07]].
+Bhukti and Antara. :: Each must bring an event house, at L1 or L2 first. In a Prashna read top-down from the Moon. See [[T-01]] and [[L-10]].
+Retrograde gate and aspects. :: Cut out the blocked spans and grade the window. See [[T-02]] and [[T-03]].
 Say it. :: State the equation and the verdict in the standard words. See [[C-09]] and [[C-10]].
 
 # Birth chart or Prashna?
 T -
 Birth chart | Shows the karma carried from the past. Best for once-in-a-lifetime events. Needs an accurate birth time.
-Prashna | One direct question, one number, one chart. Sir's working preference.
-If they disagree | On the same question, the Prashna wins.
+Prashna | One direct question, one number, one chart. The working preference.
+If they disagree | For a promise or an event, follow the Prashna.
 
 F 
 > C-02 C-08 C-04 C-06 C-07 C-09
@@ -492,8 +487,8 @@ F
 S
 The CSL gate :: decides whether the matter is promised, and its ceiling.
 The Dasa and Bhukti :: must permit. A Dasa that strongly denies blocks all its sub-periods.
-Significators that are also Ruling Planets :: are the planets that bring the event.
-Transit :: of the Sun, Moon and Lagna fixes the day and hour. It is the lowest layer.
+The Bhukti and Antara :: bring the event inside a Dasa that permits. A denying Bhukti in a good Dasa only delays.
+Ruling Planets and transits :: are an older aid for the day. They never fix or override a window.
 
 # Two cross-rules
 T -
@@ -502,7 +497,7 @@ Cross-house spoiler | A planet signifying a house that stands 6th, 8th or 12th f
 
 # What is rule and what is judgment
 T -
-Rule-derivable | The gate verdict, the house-group significators, the Ruling Planet reduction, the timing window.
+Rule-derivable | The gate verdict, the house-group significators, the timing window.
 Judgment | Rectifying a rough birth time. The last cut when two planets survive. Sequencing two opposed outcomes. Qualitative detail such as which line of business.
 
 O The two cross-rules come from an older layer of KP practice and rank below the order above. "The smaller orb wins" and the dignity ladder are not used.
@@ -544,10 +539,10 @@ Promise | "The star lord's deposition is favourable, so the matter is promised."
 Difficulty | "Yes, with difficulty: the 8 from the opposing planet means obstacles on the way."
 Delay | "The CSL is retrograde here and direct at birth, so it is delayed until it turns direct."
 Timing | "The Dasa permits. The Bhukti and Antara lords give 2, 7 and 11 at L1 and L2."
-Day | "The Moon's star is fruitful and the Sun's is not, so within 30 days, with a doubt."
+Window | "Between these dates the period lords carry the event houses." A span, never a single day.
 
 C The delivery agent may be dressed well or not, but what he delivers is what you ordered.
-P The line above is Sir's image for the sub lord. Single equations are in [[E-01]].
+P The line above is an image for the sub lord. Single equations are in [[E-01]].
 F 
 > E-01 C-10
 
@@ -555,27 +550,26 @@ F
 # Two levels of report
 T -
 Astrologer's notes | State plainly what the chart leads to, once, and mark it "please verify manually". Never as certain.
-Client's report | Never write "death", "fatal" or a date of loss. Read the chart for the person's situation in gentle, supportable words.
+Client's report | Read the chart for the person's situation in gentle, supportable words.
 
 # Wording for the client
 T The reading | What to say
-Danger to life | "A period that needs great care and medical attention."
 A serious illness | "The illness looks serious; early and continued treatment is important."
 Low immunity | "Strength is low for now; rest, nutrition and regular check-ups help."
 No full cure | "Full recovery is not clearly shown; the condition needs to be managed over time."
 Aggravation | "Flare-ups and hospital visits are possible; keep treatment regular."
 Unresolved | "A more careful reading needs the birth chart as well."
 
-# Sir's practice
+P The gravest questions are not covered in this guide. Please refer to the methods taught in your course, your class notes, or Prof. Krish Murali Eswar Sir.
+# In practice
 S
 Phrase a bad answer gently: :: "The planets are not giving a clear answer. Follow the treatment. Come back after this date."
 Advise a medical check. :: Never diagnose.
-Timing, if given, is for care, :: never for an end.
+Timing, if given, is for care. ::
 Offer one free follow-up. ::
 A repeat query the same day :: is not entertained. Ask the person to return after about six months.
 Use only the KP rules given. :: Do not add meanings from general astrology.
 
-P Sir's own terms for the astrologer's notes: "completion of life", "danger to life", "difficult times".
 F 
 
 @Q-00 | ask | Question finder: every question, grouped | Find the question the way a client asks it. One primary cusp per question; its CSL answers as "CSL = houses". Tap a question for its card.
@@ -585,22 +579,22 @@ T Question | CSL | Yes houses | No or trouble
 [[M-01|Will I marry?]] | 7th | 2, 3, 5, 7, 9, 11 + fruitful sign | 6 denial · 1, 8, 12 difficulty · 4, 10 delay
 [[M-01|Will it be a love or an arranged marriage?]] | 7th | 2, 7, 11 plus 5: love · plus 8: arranged |
 [[M-01|Will the engagement happen?]] | 7th | 3 for the engagement · 2, 7, 11 for the wedding |
-[[M-02|Will my married life be happy?]] | 11th | 2, 3, 5, 7, 9, 11 | 1, 6, 8, 10, 12
+[[M-02|Will my married life be happy?]] | 11th | 2, 3, 5, 7, 9, 11 | 1, 4, 6, 8, 10, 12
 [[M-02|Will there be a divorce or separation?]] | 11th | | 6, 8, 12 legal divorce · 1 or 10 separation
-[[M-02|Will I marry again?]] | 9th after divorce · 2nd after the spouse's death | 2, 7, 9, 11 · 2, 7, 11 | Needs duality on the 7th CSL
+[[M-02|Will I marry again?]] | 9th after divorce · 2nd for a widow or widower | 2, 7, 9, 11 · 2, 7, 11 | Needs duality on the 7th CSL
 [[M-01|Will my lover come back?]] | 5th | 2, 5, 11 |
 [[M-01|Will we live together without marrying?]] | 5th | 5, 8, 11 | 4, 6, 8, 10, 12: the affair ends
 
 # Children
 T Question | CSL | Yes houses | No or trouble
-[[M-03|Will I have a child? (she asks)]] | 5th | 2, 5, 11 + fruitful sign | 1, 4, 10 (6, 8, 12)
+[[M-03|Will I have a child? (she asks)]] | 5th | 2, 5, 11 + fruitful sign | 1, 4, 10 denial · 6, 8, 12 difficulty
 [[M-03|Will we have a child? (the husband asks)]] | 11th | 2, 5, 11 | 1, 4, 10
-[[M-03|Will medical help be needed?]] | 5th | 1, 4, 6, 8, 12 with non-barren signs |
+[[M-03|Will medical help be needed?]] | 5th | 2, 5, 11 with 8: through treatment | 6, 8, 12: a complication is likely
 
 # Education
 T Question | CSL | Yes houses | No or trouble
-[[M-06|Will school education go well?]] | 4th | 2, 4, 6, 9, 11 | 3, 5, 8
-[[M-06|Will I complete higher education?]] | 9th | 2, 4, 6, 9, 11 | 3, 5, 8, 10, 12
+[[M-06|Will school education go well?]] | 4th | 2, 4, 6, 9, 11 | 3, 5, 8, 10, 12
+[[M-06|Will I complete higher education?]] | 9th | 2, 4, 6, 9, 11, 12 | 5, 8, 10
 [[M-06|Will I clear the competitive exam?]] | 3rd | 3, 6, 9, 11 | 2, 5, 8, 10, 12
 [[M-06|Will I study abroad?]] | 12th | 3, 9, 11, 12 plus 4 or 9 | 4, 8
 
@@ -608,11 +602,11 @@ T Question | CSL | Yes houses | No or trouble
 T Question | CSL | Yes houses | No or trouble
 [[M-04|Will I get a job?]] | 6th | 2, 6, 10, 11 | 1, 5, 9 (8, 12)
 [[M-04|Will I get a promotion?]] | 6th | 2, 6, 11 plus 10 |
-[[M-04|Will I lose my job?]] | 6th | | 5, 8, 12
+[[M-04|Will I lose my job?]] | 6th | | 1, 5, 8, 9, 12
 [[M-04|Will I change my job?]] | 6th | 5, 3, 9 or 12 |
 [[M-04|Will I get a job abroad?]] | 12th | 3, 9, 11, 12 plus 6 |
-[[M-05|How will my career grow?]] | 10th | 1, 2, 6, 10, 11 | 5, 8, 9, 12
-[[M-05|Job or business: which suits me?]] | 10th | Star lord in 6 or 8: job · in 7, 10 or 11: business |
+[[M-05|How will my career grow?]] | 10th | 1, 2, 3, 6, 10, 11 | 5, 8, 9, 12
+[[M-05|Job or business: which suits me?]] | 10th | Star lord in 6: job · 7: partnership business · 1: self-employed · 10: own profession |
 [[M-05|Should I join this partnership?]] | 7th | 2, 6, 7, 11 | 1, 5, 8, 12
 [[M-05|Will I succeed on social media?]] | 3rd | 1, 3, 5, 6, 10, 11 | 2, 4, 7, 8, 9, 12
 [[M-05|Will my creative work or content succeed?]] | 5th | 3, 5, 10, 11 with 2, 6, 11 |
@@ -627,17 +621,17 @@ T Question | CSL | Yes houses | No or trouble
 
 # Travel and settling abroad
 T Question | CSL | Yes houses | No or trouble
-[[M-08|Will I travel abroad?]] | 12th | 3, 9, 12 | 4, 8
-[[M-08|Will I settle abroad?]] | 12th | 3, 9, 12 plus 11 | 4, 8
-[[M-08|Will my visa be approved?]] | 9th | 3, 6, 9, 11 | 5, 8
+[[M-08|Will I travel abroad?]] | 12th | 3, 9, 12 | No list against · 12 = 4: comes back home
+[[M-08|Will I settle abroad?]] | 12th | 3, 9 or 12 with 11 | No 11: travel only
+[[M-08|Will my visa be approved?]] | 9th | 3, 6, 9, 11 | 2, 5, 8, 10, 12
 [[M-08|Should I apply for the visa?]] | 3rd | 3, 6, 9, 11 |
 
 # Money, loans and court
 T Question | CSL | Yes houses | No or trouble
-[[M-09|Will I be wealthy?]] | 2nd | 2, 3, 6, 10, 11 | 1, 5, 8, 9, 12
+[[M-09|Will I be wealthy?]] | 2nd | 2, 6, 11 | 5, 8, 12
 [[M-09|Will I get back the money I lent?]] | 6th, with the 11th | 2, 6, 11 | 5, 8, 12
 [[M-09|Will I win a lottery?]] | 3rd | 2, 6, 11 are a must | 3, 5, 8 only add colour
-[[M-09|Will I win the court case?]] | 12th | 2, 6, 11 win · 9 compromise | 5, 7, 8, 12
+[[M-09|Will I win the court case?]] | 12th | 2, 6, 11 win · 1, 3 support · 9 compromise | 5, 7, 8, 12
 
 # Health
 T Question | CSL | Yes houses | No or trouble
@@ -652,15 +646,15 @@ T Question | CSL | Yes houses | No or trouble
 
 P "Bad" is for this matter only. 6 wins a job and a court case. 8 can be the purpose of travel. 12 is foreign travel itself.
 P For a question about a relative, rotate first: [[P-02]]. Single equations are in [[E-01]].
-O Married life: some lists also count 4 as unhappy; see [[M-02]]. Vehicle: a shorter list, 2, 4, 9, 11, is also in use. See [[B-01]].
+P Every other house on a wealth, travel or job row only colours the answer or shows the source.
 F 
 > E-01 T-01 P-02
 
 @M-01 | ask | Marriage: will it happen, and how | Primary cusp: the 7th. Read the 7th CSL through its star lord.
 T Question | Rule
 Promise | 7 = 2, 3, 5, 7, 9, 11 and a fruitful sign. Any one supporting house is enough.
-Denial | 7 = 6 by deposition. Also the 7th CSL and its star lord both in barren signs.
-Difficulty, delay | 1, 8, 12 bring difficulty. 4 and 10 bring delay, not denial.
+Denial | 7 = 6 by deposition: a sure denial. Also the 7th CSL and its star lord both in barren signs. One exception: when one node denies, the opposite node can still give if its star lord favours marriage from a fruitful sign.
+Difficulty, delay | 1, 8, 12 bring difficulty. 4 and 10 bring delay, not denial. No age is fixed for the delay; the periods give the time.
 Love marriage | 7 → 2, 7, 11 plus 5.
 Arranged marriage | 7 → 2, 7, 11 plus 8.
 
@@ -691,30 +685,37 @@ F
 T 11th CSL gives | Reading
 2, 3, 5, 7, 9, 11 | Happy married life.
 1, 4, 6, 8, 10, 12 | Unhappy married life.
-6, 8, 12 | Legal divorce.
-1 or 10 | Separation.
-1, 4, 10 | Living like roommates.
+6, 8, 12 | Legal divorce, when it is the house the star lord sits in. Owned only, they add strain.
+1 or 10 | Separation only.
+4 | Little warmth.
 
 O Another list in use takes 11 → 1, 6, 10, 12 as the divorce row. This guide grades 6, 8, 12 as legal divorce.
 # Second marriage: duality first
-P The 7th CSL must show duality. It is Mercury or Jupiter, sits in a dual sign, is in their star, or is conjoined with them. Jupiter means two. Mercury means more.
+P The 7th CSL must show duality: it is Mercury or Jupiter, sits in their sign or star, or is conjoined with or opposed by them. The gate only opens the door. Always read the 9th or the 2nd next.
 T -
 After divorce | Read the 9th: 9 = 2, 7, 9, 11.
-After the spouse's death | Read the 2nd: 2 = 2, 7, 11.
+For a widow or widower | Read the 2nd: 2 = 2, 7, 11.
+Barren check | Run it again, on the 9th or 2nd CSL and its star lord.
+9 = 8 at the star lord | The second marriage is denied.
+How many | No duality: one marriage. Jupiter: two at most. Mercury: more than two are possible.
 
+O A third marriage is not read here. Which cusp and which houses to use for it is not laid down. Say only that more than two are possible; never promise a count.
 # Oddity
 P A love or marriage out of the ordinary by social convention: the girl older, a widow or widower, a divorcee, another religion or caste, an age gap over 5 years.
 C Oddity shows when the 5th or 7th CSL is Saturn, or is conjoined with or opposed by Saturn. A Saturn star lord does not give it.
 # One reading to remember
-P 7 = 3 [1, 8]: marriage will happen, with an affectionate spouse. Sir reads the 8 by ownership as a mild flag, not a divorce flag.
+P 7 = 3 [1, 8]: marriage will happen, with an affectionate spouse. The 8 by ownership is a mild flag, not a divorce flag.
 F 
 > P-04 D-05
 
 @M-03 | ask | Children | Read the mother's chart. Avoid the father's if you can.
 T Question | Rule
 Promise | 5th CSL → 2, 5, 11 and a fruitful sign.
-Denial | 5 → 1, 4, 10 with barren signs. Also when the 5th CSL and its star lord are both in Aries, Gemini, Leo or Virgo.
-Medical help or IVF | 5 → 1, 4, 6, 8, 12 with non-barren signs.
+Denial | 5 → 1, 4, 10 at the star lord's house, above all 4, with none of 2, 5, 11 in the chain. A 10 standing with 2, 5 or 11 is difficulty, not denial.
+Both in barren signs | The 5th CSL and its star lord both in Aries, Gemini, Leo or Virgo: denied, said as "may need medical help".
+Difficulty | 6, 8, 12 grade the delivery. They do not deny.
+Medical help or IVF | 5 = 2, 5, 11 with 8.
+Adoption | 5 = 4, 10 or 11, when natural childbirth is not promised.
 Father's chart | If unavoidable, use the 11th house for all his children.
 Last child | 5th sub lord in a barren sign, but its star lord fruitful and signifying 2, 5 or 11.
 
@@ -729,40 +730,43 @@ Saturn as the 5th sub lord | Delay.
 Barren period | The Mahadasa lord and its star lord must not both be in barren signs.
 5th sub lord Mars, Sun or Ketu | Miscarriage risk. Rahu only when tied to Mars. Handle with care.
 
-P In a Prashna: she asks, read the 5th. The husband asks, read the 11th. Sir prefers the mother's number for a child.
+P In a Prashna: she asks, read the 5th. The husband asks, read the 11th. The mother's number is preferred for a child.
 O Predicting the gender of a child is left off this page.
 F 
 > P-04 P-02 C-04
 
 @M-04 | ask | Job and employment | Primary cusp: the 6th. The 10th is added for promotion, not for getting a job.
 T Question | Rule
-Will I get a job? | 6 = 2, 6, 10, 11. Against: 1, 5, 9, and 8, 12.
+Will I get a job? | 6 = 2, 6, 10, 11. The star lord in 1, 5 or 9 denies. 8 and 12 add difficulty only; they do not deny.
 Core houses | Job: 6 → 2, 6, 11.
 Promotion | 6 → 2, 6, 11 plus 10.
 Job change | 6 with 5, 3, 9 or 12. The short form is 6 → 5, 9.
 Same company | 6 + 6.
-Loss of job | 6 → 5, 8, 12.
+Loss of a job already held | 6 → 1, 5, 8, 9, 12.
 Resignation in haste | 6 → 2, 8, 9, 10.
 Termination | 10 → 5, 8, 9.
 Suspension | 10 → 1, 5, 8, 9, 12.
 Foreign job | 12 → 3, 9, 11, 12 plus 6.
 
-# Things Sir says about job equations
+# What single job equations say
 T -
 6 = 3 | A soft yes for a job, of the contract type.
 6 = 8 | Sudden.
+6 = 6 | A permanent job.
+6 = 7 | A strong boss or the public. Not a change of job.
 House 4 | Location, work from home, teaching, status quo.
 5 from 6 | The 5th is 12th from the 6th: the end of service.
 
 # Timing
-P Cover 2, 6, 10, 11 with the Dasa, Bhukti and Antara lords at L1 or L2. Add 11 to time the offer.
+P Cover 2, 6, 10, 11 with the Dasa, Bhukti and Antara lords, at L1 or L2 first. Add 11 to time the offer.
 F 
 > M-05 C-04
 
 @M-05 | ask | Career and profession | Primary cusp: the 10th. Profession is seen from the star the 10th CSL occupies.
 T Question | Rule
-Career, promotion | 10 = 1, 2, 6, 10, 11. Against: 5, 8, 9, 12.
-Job or business? | Look at the 10th CSL's star lord. 6 or 8 points to a job. 7, 10 or 11 points to business. Mixed means both.
+Career, promotion | 10 = 1, 2, 3, 6, 10, 11. Against: 5, 8, 9, 12.
+Job or business? | Look at the house of the 10th CSL's star lord. 1: self-employment. 6: a salaried job. 7: a partnership business (the 7 must be the star lord's own house). 10: an own or consulting profession. 10 = 3: agency or contract work.
+Money from work | Needs 2, 6 or 11 in the chain. 10 alone only colours it.
 Change of career | 10 → 9.
 Partnership | 7 = 2, 6, 7, 11. Against: 1, 5, 8, 12.
 Social media | 3 = 1, 3, 5, 6, 10, 11. Against: 2, 4, 7, 8, 9, 12.
@@ -787,22 +791,22 @@ F
 
 @M-06 | ask | Education | School is the 4th CSL. Higher education is the 9th CSL.
 T Question | Rule
-School | 4th CSL → 2, 4, 6, 9, 11.
-Higher education | 9th CSL → 2, 4, 6, 9, 11. Against: 3, 5, 8, 10, 12.
+School | 4th CSL → 2, 4, 6, 9, 11. Against: 3, 5, 8, 10, 12. 4 = 6 is not a denial.
+Higher education | 9th CSL → 2, 4, 6, 9, 11, 12. Against: 5, 8, 10. 9 = 8 denies.
+Doctorate, research | 12th CSL → 4, 6, 9, 11, 12. No list against.
 Competitive exam | 3rd CSL → 3, 6, 9, 11. Against: 2, 5, 8, 10, 12.
 School damaged | 4 → 3, 5, 8.
-Failure | 4 → 8.
+Failure | Needs 3, 8 or 12. 4 = 8: a failed subject or a lost year.
 Change of school | 4 → 3.
 Foreign study | Foreign travel 12 → 3, 9, 11, 12, plus 4 or 9.
 
 # Points to say
 T -
-School first | If school is not promised, higher education is moot.
-Deposition in the 1st | Reads as wisdom. It caps the result at "largely", it is not a denial.
+Each level on its own cusp | A weak school does not close college. Never blend two levels.
+9 = 1, 9 = 3 | Drawn to higher learning; towards research.
 Which stream | The 9th CSL's stream, matched with the 10th CSL's star professions and the income houses.
 What the levels mean | 4th: school to about the 10th standard. 9th: 12th standard, college and post-graduation.
 
-O Doctorate or PhD: one reading takes it from the 12th CSL (4, 9, 11 plus Saturn) and keeps the 9th CSL for college only. Report both; never blend them.
 F 
 > C-08 M-08
 
@@ -812,7 +816,9 @@ Buy a house or land | 4 = 2, 4, 6, 11. Against: 3, 5, 8, 10, 12.
 Owning a house, short list | 4 → 2, 4, 11.
 Construct a house | 4 → 4, 11.
 Construct with a housing loan | 4 → 4, 11 plus 12.
-Sale | 4 → 3, 5, 10. Add 2 or 11 for profit, 8 or 12 for loss.
+Sell, shift or move out | 4 = 3, 5, 8, 9, 10, 12.
+4 = 8 at the star lord's house | No purchase.
+With 12 | The 12 beside the buying houses: bought on a loan. 4 = 6 alone: rental income.
 Handing over from the builder | 4 → 2, 4, 11 plus Mars.
 Taking possession of a flat | 4 → 9, 11.
 Occupying a new house | 4 → 1, 11.
@@ -828,25 +834,25 @@ Vehicle theft | 4 → 4, 6, 8, 12 plus Saturn or Rahu.
 
 P Timing houses for property: 2, 4, 6, 11.
 O House purchase has two older lists as well: 4, 11, 12 and 4, 9, 11. When in doubt, read both and say so.
-O A wider property list adds house 1 (4 = 1, 2, 4, 6, 11). A shorter vehicle list is 2, 4, 9, 11. See [[B-01]].
 F 
 > C-04 B-01
 
 @M-08 | ask | Travel, visa and settling abroad | Primary cusp: the 12th for going abroad, the 9th for the visa.
 T Question | Rule
-Foreign travel | 12 = 3, 9, 12. A wider list adds 11.
-Settle abroad | Add 11. Timing houses: 3, 9, 11, 12.
-Against | 4 and 8. The 4th is the homeland.
-Visa application | 3rd, with 3, 6, 9, 11. A wider list adds 12.
-Visa approval | 9 = 3, 6, 9, 11. Against: 5 and 8.
+Foreign travel | 12 = 3, 9, 12. Without one of them no other house gives travel. 11 alone: not ruled out, but not strong.
+Settle abroad | 3, 9 or 12 with 11. No 11: travel only. 6 is not a settling house.
+Against | There is no list against travel; other houses only colour it. 12 = 4: comes back home.
+Permanent residency | An approval: read the 9th.
+Visa application | 3rd, with 3, 6, 9, 11.
+Visa approval | 9 = 3, 6, 9, 11. Refusal: 2, 5, 8, 10, 12. 1, 4, 7 only colour.
 
 # Distance
 T Local, up to 30 | 30 to 300 | Over 300
 3rd | 9th | 12th
 
 # Purpose: add one house
-T Study | Medical | Job | Pleasure | With spouse
-4 or 9 | 8 or 12 | 6 | 5 | 7
+T Study | Medical | Job | Profession | Business | Pleasure
+9 | 8 | 6 | 10 | 7 | 5
 
 # Points to say
 T -
@@ -870,18 +876,19 @@ T House | Source | House | Source
 6 | Job | 12 | Foreign
 
 T Question | Rule
-Rich or poor | 2 = 2, 3, 6, 10, 11 is rich. 2 = 1, 5, 9, 8, 12 is poverty.
-Loss | The house plus 5, 8, 12.
+Rich or poor | Star lord of the 2nd CSL in 2, 6, 11: wealth. In 5, 8, 12: loss and poverty. Every other house only shows the source.
+Very large money | 2, 6, 11 together with 5.
+Loss | Any two of 5, 8, 12 together, on the 2nd first, then on every money chain.
 Lent money: will it return? | 6th with the 11th: 2, 6, 11. Against: 5, 8, 12.
-Loan repayment | 6 → 5, 8, 12.
-Lottery | 3rd CSL. 2, 6, 11 are a must. 3, 5, 8 only add the colour: luck, speculation, suddenness.
+Loan repayment | No equation of its own. It comes in periods that bring 2 and 11.
+Lottery | 3rd CSL. 2, 6, 11 are a must. 3, 5, 8 only add the colour. The 5 gains only with 2, 6 or 11; with 8 or 12 it is loss.
 
 # Court case
 T -
-Will I win? | 12th CSL: 2, 6, 11 win. 9 is a compromise. 5, 7, 8, 12 mean severe losses.
+Will I win? | 12th CSL: 2, 6, 11 win. 1 and 3 support. 9 is a compromise. 12 = 4: status quo. 5, 7, 8, 12 mean severe losses.
 Self against opponent | Self: 1, 2, 3, 6, 10, 11. Opponent: 7, 8, 9, 12, 4, 5.
 
-P Example. 2nd CSL Mercury, star lord Sun in 11 owning 11: 2 = 11 [11]. Sufficient, incremental wealth and no poverty, but not very rich, since only 11 is seen.
+P Any chain that shows 2, 6 or 11 earns from that house's matters. 3, 5, 8 or 10 without them is colour only, never money.
 O The self-against-opponent reading is an older one. The 12th CSL row is the main rule.
 F 
 > D-07
@@ -894,14 +901,16 @@ Ill health | 6 → 1, 8, 12.
 Chronic illness | 6 → 1, 6, 8 plus Saturn.
 Always in poor health | 1 → 1, 6, 8, 12.
 Hospitalisation, expenses | 6 = 12.
+Surgery possible | Mars in the chain of the 5th, 6th, 8th or 12th CSL. One chain is enough.
 
 # Nature of the treatment: the 5th CSL and its star lord
 T Planet | Treatment | Planet | Treatment
-Ketu | Alternative | Mars | Surgery
+Rahu, Ketu | Alternative | Mars | Surgery
 Jupiter | Standard procedure | Moon | Liquid medicine
 Sun | Injection | Mercury | Nerve medicine, acupuncture
+Venus | Sweet medication | |
 
-# Words Sir uses
+# Words for the planets
 T -
 Saturn | Chronic.
 Rahu | Aggressive.
@@ -913,9 +922,9 @@ The stars to read | The star of the 6th CSL, plus the stars of planets conjoined
 Saturn, Rahu or Ketu in the picture | Advise medical tests. Never name a disease.
 
 # In a Prashna
-P For a relative, rotate the chart and read two Moons. Check the Badhaka: for cure questions it matters. For when the cure comes, read the periods top-down: [[T-01]].
+P For a relative, rotate the chart and read two Moons. For when the cure comes, read the periods top-down: [[T-01]].
 C Phrase a hard answer gently: follow the treatment, and come back after a date.
-P The star-wise disease list is long and is not reproduced here. [[C-10]] covers the wording for grave outcomes.
+P The star-wise disease list is long and is not reproduced here. [[C-10]] covers the wording for hard answers.
 F 
 > P-02 P-03 T-01 C-10
 
@@ -929,12 +938,12 @@ T Equation | Reading | Card
 7 = 3 [1, 8] | Marriage will happen, affectionate spouse; the 8 by ownership is a mild flag. | [[M-02]]
 11 = 6, 8, 12 | Legal divorce (married life is read from the 11th). | [[M-02]]
 11 = 1 or 10 | Separation. | [[M-02]]
-11 = 1, 4, 10 | Living like roommates. | [[M-02]]
-5 = 1, 4, 10 | Childbirth denied, with barren signs. | [[M-03]]
+11 = 4 | Little warmth. | [[M-02]]
+5 = 1, 4, 10 | Childbirth denied, above all 4, when 2, 5, 11 are absent. | [[M-03]]
 6 = 3 | A soft yes for a job, of the contract type. | [[M-04]]
 6 = 8 | Sudden. | [[M-04]]
 6 + 6 | Same company. | [[M-04]]
-6 = 5, 8, 12 | Loss of job. | [[M-04]]
+6 = 1, 5, 8, 9, 12 | A job already held can be lost. | [[M-04]]
 6 = 12 | Hospitalisation, expenses. | [[M-10]]
 6 = 5, 11 | Recovery, good health. | [[M-10]]
 10 = 9 | Change of career. | [[M-05]]
@@ -945,7 +954,7 @@ T Equation | Reading | Card
 9 = 5 | Mantra. | [[C-09]]
 12 = 12 | Foreign travel promised. 12 is the matter itself here. | [[M-08]]
 8 = 8 | Inheritance favoured. | [[L-07]]
-2 = 11 [11] | Sufficient, incremental wealth; not very rich. | [[M-09]]
+2 = 2, 6 or 11 | Wealth. 2 = 5, 8 or 12: loss. | [[M-09]]
 3 = 9 = 5 (visa) | 5 is the denial of 6. The appeal does not succeed. | [[P-05]]
 5 = 3 (addiction) | Recovery through own effort and will power. | [[P-05]]
 1 = 7 (lost gold) | Someone may have taken it. | [[P-06]]
@@ -959,7 +968,7 @@ F
 
 @P-01 | prashna | Prashna in eleven steps | Never jump to the verdict. Each step is a gate: if a gate closes, stop and say why.
 S
-Number. :: One random number, 1 to 249. Cast the chart at the moment of judgement.
+Number. :: One random number, 1 to 249. A number above 249 is not used; ask again. Cast the chart at the moment of judgement.
 Cusp. :: Name the question's cusp and its good and bad houses. See [[Q-00]].
 Rotate :: if the question is about another person. See [[P-02]].
 Genuineness gate. :: Read the Moon. See [[P-03]].
@@ -968,7 +977,7 @@ Equation. :: Star lord's deposition first, ownership in brackets.
 Retrograde gate. :: The CSL and its star lord. See [[L-14]].
 Matter checks. :: Barren signs, Punarpoo, oddity, duality. See [[P-04]].
 Verdict, :: in one line. See [[C-02]].
-Timing. :: From the Moon, top-down: Dasa permits, then Bhukti and Antara at L1 or L2, the retrograde gate, aspects, then Ruling Planets. See [[T-01]].
+Timing. :: From the Moon, top-down: Dasa permits, then Bhukti and Antara, the retrograde gate, then aspects. See [[T-01]].
 Re-ask. :: If denied, say when they may ask again. See [[P-05]].
 
 C Golden rule: the star lord's deposition cannot be denied.
@@ -1005,11 +1014,10 @@ T 1st | 2nd | 3rd | 4th | 5th
 S
 Rotate only when the question is truly about a relative. ::
 The rotated chart is that person's karma and mind, :: as if they had asked you themselves.
-Maraka and Badhaka :: are counted from the rotated chart.
 Steps 5 to 11 :: all use the rotated chart. What changes on rotation is listed in [[P-08]].
 
 P Example. A father asks about his daughter's marriage. Rotate to the 11th, not the 5th, then read the new 7th CSL.
-P Sir prefers the mother's number for a child. He never rotates to the 12th.
+P The mother's number is preferred for a child. The chart is never rotated to the 12th.
 F 
 > P-08 P-03
 
@@ -1023,7 +1031,7 @@ D | The Moon's own ownership
 + | The Moon's sub lord: its deposition and ownership
 
 K
-Genuine :: Any of these touches any house related to the query.
+Genuine :: Any of these touches any house related to the query. Planets conjoined with or opposing the Moon count too.
 Not genuine :: None does. Do not predict. Ask for a new number.
 
 P Read in the order A, C, B, D, then the sub lord. If nothing links to the houses of the question, do not judge.
@@ -1033,7 +1041,6 @@ Do not demand | the primary house itself.
 Do not use | a Ruling Planets agreement test for genuineness.
 Two Moons | For a relative: the querent's Moon before rotating, the relative's Moon after.
 Depositions and ownerships | Depositions are the main thoughts. Ownerships are fainter fears or hopes.
-Badhaka | If the Moon touches the chart's Badhaka house, the worry is about death itself. Answer with great care.
 
 # Read what the querent is really saying
 P A health question with the Moon's ABCD at 2, 4, 7, 10 and its sub lord in 8 says: there is no improvement (4, 10), I am worried (8), it may be dangerous (2, 7). Genuine, even without 6 or 12.
@@ -1053,7 +1060,7 @@ P Present and not cancelled: marriage only after 33, and only if the 7th CSL pro
 # 3. Oddity
 P The 5th CSL (love) or 7th CSL (marriage) is Saturn, or is conjoined with or opposed by Saturn. A Saturn star lord does not give it.
 # 4. Duality (second marriage)
-P The 7th CSL is Mercury or Jupiter, sits in a dual sign, is in their star, or is conjoined with them. Jupiter means two, Mercury more.
+P The 7th CSL is Mercury or Jupiter, sits in their sign or star, or is conjoined with or opposed by them. Jupiter: two marriages at most. Mercury: more than two are possible. See [[M-02]].
 # Reading nodes and Saturn
 T -
 A node in its own star, unaspected | Gives the sign lord's result.
@@ -1095,11 +1102,11 @@ Number :: from a blood relative or the person affected.
 Rotate. :: A person: to their house. An object: to its cusp.
 Genuineness :: with the Moon, after rotating.
 Read the new 1st CSL's star lord only, :: plus the CSL's conjoined and opposing planets. Do not walk further.
-Maraka and Badhaka first, :: from the rotated Lagna. A star lord connected to both means lost for good.
+Whether the person is safe :: is not covered in this guide. Please refer to the methods taught in your course, your class notes, or Prof. Krish Murali Eswar Sir.
 Then the element of the star lord's sign, :: not the CSL's own sign.
 
 T Fire | Land | Air | Water
-Injured or damaged | Safe | Safe, far away | Lost
+Injured or damaged | Safe | Safe, far away | Not covered here
 
 # Will it come back?
 T -
@@ -1121,11 +1128,11 @@ T Cusp | Object
 11 | Favourite items
 12 | Footwear
 
-P For a missing person the water sign carries the gravest reading. See [[C-10]] for how to word it. Direction by planet: Sun E, Moon NW, Mars S, Mercury N, Jupiter and Ketu NE, Venus SE, Saturn W, Rahu SW.
+P Direction by planet: Sun E, Moon NW, Mars S, Mercury N, Jupiter and Ketu NE, Venus SE, Saturn W, Rahu SW.
 F 
 > P-02 P-08 C-10
 
-@P-07 | prashna | Write every Prashna the same way | Sir's most common correction is not following the template.
+@P-07 | prashna | Write every Prashna the same way | The most common mistake is not following the template.
 T # | Heading | What to write
 1 | Chart | Horary number, date and time to the second, your place, the question in the querent's words.
 2 | Rotation | "Rotated to the 11th (daughter of a father)" or "Not rotated".
@@ -1134,7 +1141,7 @@ T # | Heading | What to write
 5 | Retrograde | CSL and star lord: direct, or retrograde with the birth-chart comparison.
 6 | Matter checks | Barren signs, Punarpoo, oddity, duality: only those the question needs.
 7 | Verdict | One of the five verdicts, in plain English.
-8 | Timing or re-ask | The period window and the Ruling Planets day if asked, or the date to ask again.
+8 | Timing or re-ask | The period window as a span of months if asked, or the date to ask again.
 
 # Common mistakes, and the fix
 T Do not | Do
@@ -1144,11 +1151,11 @@ Treat all houses in the chain as equal | Let the star lord's deposition decide t
 Use sign lords, exaltation or debilitation | Use the sign only for nature, barrenness, duality
 Read only one Moon for a relative | Read the querent's Moon, then the relative's
 Accept a favourite number | One query, one random number
-Add meanings from general astrology | Use only Sir's rules
+Add meanings from general astrology | Use only the KP rules given
 
 F 
 
-@P-08 | prashna | Reading a rotated chart: what changes | This page describes how the KP Astro AI app shows a rotated chart. It is how the tool behaves, not a teaching rule.
+@P-08 | prashna | Reading a rotated chart: what changes | This page describes how KP software shows a rotated chart. It is how the tool behaves, not a teaching rule.
 # What does not change
 T Item | Why
 Positions of planets and cusps; their sign, star and sub lords | Sky positions do not depend on the Lagna.
@@ -1173,7 +1180,7 @@ For the aspect grade of a period, :: take the two natures from the rotated chart
 Period dates :: are the same in both charts.
 
 C Rotation renumbers the houses. It does not move a single planet.
-O Fortuna for a rotated question: the app shows a new Fortuna. Whether to use it has not been stated as a rule. Use it only when the question itself is rotated.
+O Fortuna for a rotated question: KP software shows a new Fortuna. Whether to use it has not been stated as a rule. Use it only when the question itself is rotated.
 F 
 > P-02 L-12 T-03
 
@@ -1181,13 +1188,13 @@ F
 C In a Prashna the Moon starts the calendar. The periods run from the Prashna Moon, not from the birth chart.
 S
 Promise first. :: No promise, no timing. See [[C-02]].
-Find the running periods. :: The Prashna Moon's star lord is the running Dasa lord. Read the Dasa, Bhukti and Antara dates from the app's table.
+Find the running periods. :: The Prashna Moon's star lord is the running Dasa lord. Read the Dasa, Bhukti and Antara dates from your KP software.
 Dasa. :: It must signify the event houses. It may use any level, but L3 and L4 count only if L1 and L2 do not deny.
-Bhukti. :: It counts only at L1 or L2. A Bhukti without the event houses gives the event in none of its Antaras. Move to the next Bhukti.
-Antara. :: It counts only at L1 or L2. The first Antara that qualifies is the window.
+Bhukti. :: L1 and L2 come first; L3 and L4 count only when its own L1 and L2 do not deny. A Bhukti without the event houses gives the event in none of its Antaras. Move to the next Bhukti.
+Antara. :: The same test. The first Antara that qualifies is the window.
 Retrograde gate. :: Test each lord and its star lord. See [[T-02]].
 Grade the window. :: The aspect between the lords shows how smoothly it comes. See [[T-03]].
-Say the window in months. :: For the day and the hour, see [[C-07]].
+Say the window as a span of months. :: Never a single day.
 
 # Rules
 T -
@@ -1206,40 +1213,42 @@ F
 @C-04 | time | Timing 1: which period gives the event | The lords that give the event join the house group at L1 or L2, again and again.
 # Houses to cover when timing
 T Matter | Timing houses
-Marriage | 2, 3, 5, 7, 9, 11
+Marriage | 2, 7, 11
 Childbirth | 2, 5, 11
 Job | 2, 6, 10, 11
 Career | 1, 2, 6, 10, 11
 Property | 2, 4, 6, 11
-Higher education | 2, 4, 6, 9, 11
+Higher education | 2, 4, 6, 9, 11, 12
 Foreign settlement | 3, 9, 11, 12
-Wealth | 2, 3, 5, 6, 8, 10, 11
+Wealth | 2, 6, 11
 
 # Rules for the period lords
 S
 The Dasa must permit. :: It may use any level, but L3 and L4 count only if L1 and L2 do not deny.
-Bhukti and Antara lords count only at L1 or L2. :: The first Antara that qualifies is the window.
+For every lord, L1 and L2 come first. :: L3 and L4 count only when that lord's own L1 and L2 do not deny. The first Antara that qualifies is the window.
+When L1 and L2 disagree, L1 wins. :: A favourable L1 beats an unfavourable L2. An empty or unfavourable L1 lets an unfavourable L2 deny.
+Timing is read to the Antara. :: A Sukshma may narrow the window; it is not needed. Never go finer.
 Use only the running lords. :: Never mix in a planet that is not running.
 No lord has to show every house. :: Together the lords cover the group, but a level that shows none of the event houses does not pass.
 Cover the whole equation: :: the core houses plus every house the CSL connects to.
 Skip barren periods :: for marriage and childbirth. A lord is barren when it and its own star lord are both in barren signs. One alone has no effect.
 A lord, or its star lord, direct at birth but retrograde in transit :: gives no result in that span. See [[T-02]].
-The first strong period after the marriageable age :: gives the marriage.
+The first period that passes every gate :: gives the event. For a marriage start from the legal age, not from today.
+A Dasa that denies blocks. :: A Bhukti that denies inside a good Dasa only delays.
 
 # For marriage
-P Dasa: an activator of 2, 7 or 11. Bhukti and Antara: must bring 2, 7, 11 strongly, at L1 or L2. Any two of 2, 7, 11 will do, but not just one.
-O For the promise, any one supporting house is enough and 6 must not come. For timing, the period lords must bring 2 and 7; 11 helps. Treat the timing reading as provisional.
+P Together the lords cover 2, 7, 11; each lord brings at least one. The house where the 7th CSL's star lord sits must also be active. A lord whose star lord sits in 6 does not give the marriage, and nothing rescues it. 8 brings it with difficulty; 1 and 12 difficulty; 4 and 10 delay.
 F 
 > T-01 C-05 T-02 C-06 C-07
 
 @C-05 | time | Timing 2: grading a period | Is this Bhukti good or bad for the native? Grade each adjacent pair of lords.
 S
 Nature of each lord. :: Its sub lord in 1, 2, 3, 6, 10, 11 makes it benefic.
-Aspect between the two lords. :: Good: 30°, 60°, 120°. Bad: 0°, 45°, 90°, 135°, 150°, 180°. Orb and use: [[T-03]].
+Aspect between the two lords. :: Good: 30°, 60°, 120°. Bad: 0°, 90°, 180°. The minor angles 45°, 135°, 150° are not graded. Orb and use: [[T-03]].
 Grade each adjacent pair: :: Dasa–Bhukti, Bhukti–Antara, Antara–Sukshma. No aspect, or the same planet, is ungraded.
 Nature of the period: :: the houses the lords give at L1 and L2.
 
-# Sir's aspect matrix (higher lord first)
+# The aspect matrix (higher lord first)
 T Higher lord | Aspect | Lower lord | Period
 Benefic | Good | Benefic | BEST
 Benefic | Bad | Benefic | Malefic
@@ -1248,11 +1257,11 @@ Benefic | Bad | Malefic | Malefic
 Malefic | Good | Benefic | Malefic
 Malefic | Bad | Benefic | Malefic
 Malefic | Good | Malefic | WORST
-Malefic | Bad | Malefic | Benefic
+Malefic | Bad | Malefic | Held in check
 
 # Which event exactly
 P The lower lord delivers. Its A names the subject. The grade picks the side: benefic means gained, malefic means lost or hurt. The higher lord sets the scene.
-C A good aspect strengthens what malefics do. A bad aspect between two malefics turns the period benefic.
+C A good aspect strengthens what malefics do. A bad aspect between two malefics holds both in check: not worse, and not called good.
 P Even a worst Bhukti has relief Antaras. Time big moves for them.
 F 
 > T-03 L-12 C-06
@@ -1268,34 +1277,34 @@ S
 The Dasa lord and its star lord. :: If either is blocked, the whole Dasa gives nothing in that span.
 The Bhukti lord and its star lord. ::
 The Antara lord and its star lord. ::
-Cut each blocked span out of the window. :: Take the dates from [[T-04]] or from the app, and say when the planet turns direct.
+Cut each blocked span out of the window. :: Take the dates from [[T-04]] or from your KP software, and say when the planet turns direct.
 
 # In a Prashna
 T -
 Which chart is "birth" | The person's own birth chart, when it is known.
-No birth chart | The Prashna chart stands in for it. A lord that is retrograde at the Prashna is not blocked by its later retrograde spans.
+No birth chart | Never treat the Prashna as the birth chart. Ask the birth date; if it is not known, say both ways: direct at birth, no result in that span; retrograde at birth too, no block.
 A retrograde Dasa lord in its own star | Denies.
 The CSL or its star lord retrograde | That is the promise gate, a separate test. See [[L-14]]. Without a birth chart it is safer to predict after the planet turns direct.
 
 C Sun, Moon, Rahu and Ketu are never retrograde. They are never blocked by this gate, but their star lords can be.
 # How it sounds
 P "Jupiter is the star lord of the Dasa lord and was direct at birth. Jupiter is retrograde from 13 Dec 2026 to 13 Apr 2027, so the Dasa gives no progress in those months. Treatment continues; the result waits."
-O When the birth chart is not known and a period lord is retrograde at the Prashna, it is fair to tell the person that the reading assumes the same status at birth.
+P The block holds back harm as well as good: a lord that promises aggravation only pauses while retrograde.
 F 
 > L-14 T-04 T-01
 
 @T-03 | time | Aspects between period lords | The angle between two running lords shows whether the period runs smoothly or roughly.
 T Kind | Angles
 Good | 30°, 60°, 120°
-Bad | 0°, 45°, 90°, 135°, 150°, 180°
-None | Any other angle. The pair is not graded.
+Bad | 0°, 90°, 180°
+Not graded | 45°, 135° and 150° are minor angles and are left out. Any other angle is no aspect.
 
 # Orb
 K
 Sun :: 6°40′
 Every other planet :: 3°20′
 
-P An angle counts when the two planets are within the orb of the exact figure. The app's Aspects table already applies this. Two lords 17° or 18° apart, for example, have no aspect.
+P An angle counts when the two planets are within the orb of the exact figure. When the two orbs differ, use the larger. An aspects table in KP software already applies this. Two lords 17° or 18° apart, for example, have no aspect.
 # How to use it
 S
 Take adjacent pairs: :: Dasa and Bhukti, then Bhukti and Antara.
@@ -1306,16 +1315,17 @@ Read the pattern :: as higher lord, aspect, lower lord. The full matrix is in [[
 T Higher lord | Aspect | Lower lord | Period
 Benefic | Good | Benefic | Best
 Malefic | Good | Malefic | Worst
-Malefic | Bad | Malefic | Benefic
+Malefic | Bad | Malefic | Held in check
 Benefic | Bad | Benefic | Malefic
 
 C The aspect grades the quality of a period. It never creates a promise that the CSL has not given.
 P The same planet as both lords, or no aspect between them, is left ungraded. Angles do not change when a chart is rotated.
+P Two malefics in a bad aspect hold each other in check. The period is not made worse, and it is not called good.
 F 
 > C-05 L-12 T-01
 
 @T-04 | time | Retrograde calendar, 2026 to 2030 | A quick lookup for the retrograde gate. Dates are in Indian Standard Time.
-P Use this page with [[T-02]] and [[L-14]]. A planet is retrograde from the first date to the second. The dates were calculated for this guide and spot-checked against KP Astro AI; for an actual reading, confirm them there.
+P Use this page with [[T-02]] and [[L-14]]. A planet is retrograde from the first date to the second. The dates were calculated for this guide and spot-checked; for an actual reading, confirm them in your KP software.
 # Mercury
 T Turns retrograde | Turns direct
 26 Feb 2026 | 21 Mar 2026
@@ -1372,7 +1382,7 @@ C The calendar only supplies the dates. What a retrograde planet does is decided
 F 
 > T-02 L-14
 
-@C-06 | time | Timing 3: the Ruling Planets | The planets ruling the moment of judgement bring the event.
+@C-06 | time | Timing 3: the Ruling Planets | An older aid for the day. The periods time the event.
 # Seven, strongest first
 T # | Ruling Planet | Note
 1 | Lagna sub lord | Strongest. Changes every few minutes, so note the seconds.
@@ -1394,12 +1404,14 @@ E | Keep a retrograde planet in the star of a direct star lord.
 F | The birth chart has the final word. Only one case removes a planet: retrograde now, direct at birth.
 
 C The golden link: the event comes through planets that are both significators and Ruling Planets.
-P Ruling Planets are for timing only. They are never a test of whether a query is genuine.
+C Present practice: time the event by the Dasa, Bhukti and Antara. Ruling Planets do not fix or override a window; the errors are too many. This page is kept for study.
+P Ruling Planets are never a test of whether a query is genuine.
 O The worked examples apply the same method to birth charts and to Prashna. It is not stated as a rule in words.
 F 
 > C-07
 
 @C-07 | time | Timing 4: the day and the hour | Use this only when the running Dasa and Bhukti permit the event.
+C A study page. This day-level method is provisional. An event is told as a span of months from the periods.
 P A fruitful star here means the star lord of the Moon (or of the Sun) signifies the matter's favourable houses. It is not the same as a fruitful sign.
 T Moon's star | Sun's star | When the event happens
 Fruitful | Fruitful | Within 24 hours, when the Lagna enters the most favourable sign, star and sub.
@@ -1437,16 +1449,15 @@ T # | Test | Stars to know
 3 | Moon and Saturn conjunct within 3°20′ |
 4 | Moon and Saturn opposite, 180° ± 3°20′ |
 
-# The six steps, always in this order
+# The five steps, always in this order
 S
 Is it present? :: The four conditions. One is enough.
 Is it cancelled? :: The nine cancellations in [[D-02]]. One is enough. Always run all nine.
 Set the age rule. :: Present and not cancelled: only after about 33. Otherwise normal timing.
 Check the promise. :: The 7th CSL and its star lord. 7 = 6 is denial.
-Check the life span. :: The 1st CSL's star lord, with Maraka and Badhaka.
 Time the marriage :: with the strongest L1 and L2 lords of 2, 7, 11.
 
-O The age is given as "about 32.5 years" in one place and "after 33" in another. Use whole-year 33, then check barren Dasas.
+O The age is given three ways: after the 32nd birthday, about 32.5 years, and after 33. Use whole-year 33; when a window falls between the 32nd birthday and 33, state both dates. Then check barren Dasas.
 F 
 > D-02 M-01
 
@@ -1472,14 +1483,14 @@ Always run all nine. :: Seeing a dosha does not mean marriage comes after 33.
 The 7th CSL must promise. :: Denied is denied.
 Do not time a marriage before 33 :: while the dosha is active.
 
-O The sub-lord version of rule 7 is still under Sir's research and is not released.
+O The sub-lord version of rule 7 is still under research and is not released.
 F 
 > D-01
 
-@D-03 | deep | Birth-time rectification: the order of work | Life-events matching is Sir's preferred method. The true birth moment is the first breath.
+@D-03 | deep | Birth-time rectification: the order of work | Life-events matching is the preferred method. The true birth moment is the first breath.
 T Method | Standing
 Life-events matching | Preferred. Detailed and slow, but much better accuracy.
-Ruling-Planet matching | Prof. KSK's method. Reproduced, but not recommended: complicated and error-prone.
+Ruling-Planet matching | An older method. Reproduced, but not recommended: complicated and error-prone.
 
 # Cusp-first elimination
 S
@@ -1499,7 +1510,7 @@ How it shows | The cusp sub lord itself is Saturn, or is conjoined with or oppos
 What does not count | The star lord. "Rahu in the star of Saturn is not an oddity. Saturn in the star of Rahu is."
 Second marriage after divorce | Read from the 9th. The 9th CSL carries the oddity; the 7th must not.
 
-P Beginners: a 20-minute window. Sir: up to two hours, over five or six sittings.
+P Search a small window around the recorded time. Real errors are small: a few minutes, often only seconds. A correction of half an hour or more is not a correction; it is another person's chart.
 F 
 > D-04
 
@@ -1533,9 +1544,9 @@ F
 @D-05 | deep | Marriage matching: five methods, one order | A, then B, C, D, E, then timing. Report every method. When they disagree, say both.
 T Code | Method | Rule
 A | Made for each other | Groom's 7th CSL = bride's Moon star lord, or the reverse. One direction is enough.
-B | Each chart alone | 7th CSL for marriage, 11th CSL for married life. Sir: the most important method.
+B | Each chart alone | 7th CSL for marriage, 11th CSL for married life. The most important method.
 C | KPDP, ten steps | Mentality, love, deep personality, joy, appreciation, physical, overall, probability, regularity, timing.
-D | Sir's 17 checks | Is each person sound alone: lifespan, wealth, child, health, married life.
+D | The 17 checks | Is each person sound alone: wealth, child, health, married life.
 E | House by house | Each house's CSL in one chart against the same house's CSL in the other, by aspect.
 
 # Details to remember
@@ -1543,7 +1554,7 @@ T -
 B, marriage | 7 = any of 2, 3, 5, 7, 9, 11 with a fruitful sign. 11 = the same set: happy.
 C, step 3 | Passing pairs of Lagna elements: Fire–Fire, Water–Water, Fire–Air, Water–Earth, Air–Water. Air–Air and Earth–Earth fail.
 D, essential checks | The bride's 5th, the 6th, the 7th, the 11th, the 3rd CSL (mindset), the 6th CSL (health).
-E, aspects | Benefic 30°, 60°, 120°. Malefic 0°, 45°, 90°, 135°, 150°, 180°. The 5th and 7th matter most.
+E, aspects | Benefic 30°, 60°, 120°. Malefic 0°, 90°, 180°. The minor angles 45°, 135°, 150° are ignored. The 5th and 7th matter most.
 Timing | Method B must show marriage for both, with 2, 7, 11 active in both at once.
 
 # Golden rules
@@ -1555,36 +1566,12 @@ Confirm the birth time. :: Try 2 to 5 minutes either side and say what each bran
 F 
 > M-01 M-02
 
-@D-06 | deep | Longevity: the bracket method | A study method for practice charts. Every reading depends on an accurate birth time.
-# Fixing the lifespan bracket
-S
-Lagna sign :: and its modality: movable, fixed or dual.
-Badhaka house: :: 11th for movable, 9th for fixed, 7th for dual.
-Maraka houses: :: 2 and 7. For a dual Lagna the 7th is Badhaka, so Maraka is the 2nd only.
-Find the 1st CSL :: and its star lord.
-Take that star lord's deposition and ownership. :: Stop there.
-Test it against Maraka and Badhaka. ::
-
-T The 1st CSL's star lord signifies | Bracket (Prof. KSK)
-Both Maraka and Badhaka | Short: under 33
-Either one | Medium: 33 to 66
-Neither | Long: over 66
-
-# Roles in the later steps
-T -
-Badhaka | The deliverer. It sets the Dasa.
-Maraka | The giver. It sets the Bhukti.
-
-# Safeguards in the procedure
-T -
-Time sweep | Re-test five minutes either side. If the bracket flips, abstain.
-Conflict | If the bracket and the running Dasa disagree, treat the bracket as suspect.
-
-C Disclose only a clean "long". Otherwise abstain and refer to an experienced astrologer.
-P Sir's own terms are "completion of life" and "danger to life". [[C-10]] has the wording for clients.
+@D-06 | deep | Life span | Not covered in this guide.
+P This guide does not give a method for the span of life, and it gives no reading of that kind.
+C Please refer to the methods taught in your course, your class notes, or Prof. Krish Murali Eswar Sir.
+P For how to word a hard answer gently, see [[C-10]].
 F 
-> L-05 C-10
-
+> C-10
 @D-07 | deep | Fortuna: choosing a good day | A sensitive point that brings fortune when the Sun or Moon lights it up.
 C Fortuna = Lagna + Moon − Sun
 P Fortuna improves the matters of the house it occupies. Act when the Moon or the Sun transits the Fortuna star, or any other star owned by the same star lord.
@@ -1638,29 +1625,21 @@ P Numerology, mantra, yantra and vastu are not covered here.
 F 
 > L-12 L-10
 
-@B-01 | back | Open points register | Every point that is still open, in one place. Nothing here is decided.
-# Lists that differ
-T Item | Versions in use | Pages
-Vehicle houses | 2, 4, 9, 11, or 2, 4, 6, 9, 11 with the 9th a must. | [[L-07]] [[Q-00]] [[M-07]]
-House houses | 2, 4, 11, or 2, 4, 6, 11, or 1, 2, 4, 6, 11. | [[L-07]] [[M-07]]
-Unhappy married life | 1, 6, 8, 10, 12. Some lists add 4. | [[Q-00]] [[M-02]]
-Job or business | Star lord in 6 or 8: job; in 7, 10 or 11: business. A shorter form: 6 job, 7 business. | [[M-05]]
-
-# Open points carried on the pages
-T Point | Status | Page
-L1 to L4 ranking order | Read from the app's table. | [[L-10]]
-Marriage: promise and timing houses | Provisional reading. | [[C-04]]
-Ruling Planets for birth charts and Prashna alike | Shown by example, not stated as a rule. | [[C-06]]
-Moon linked to the question only through a node's chain | Treat as doubtful. | [[P-03]]
-Divorce row | 6, 8, 12 used here; 1, 6, 10, 12 is another list. | [[M-02]]
-Doctorate or PhD | Two readings; report both. | [[M-06]]
-House purchase | Older lists 4, 11, 12 and 4, 9, 11. Read both. | [[M-07]]
+@B-01 | back | Open points register | The points that are still open. Nothing here is decided.
+T Point | Where it stands | Page
+Third marriage | Cusp, houses and timing are not laid down. Not read. | [[M-02]]
+Punarpoo age | "After 32", "about 32.5" and "after 33". State both dates when a window falls between. | [[D-01]]
+Punarpoo rule 7, sub-lord version | Under research; not released. | [[D-02]]
+A node in the other node's star, nothing conjoined | Read two ways. Until settled: the star-lord node's house first, then the sign lord. | [[L-11]]
+A retrograde Dasa lord in its own star, in a Prashna | It denies. How long the denial lasts is read as "while it stays retrograde". | [[T-02]]
+Divorce row | An older list takes 1, 6, 10, 12. This guide uses 6, 8, 12 at the star lord's house. | [[M-02]]
+House purchase | Two older lists, 4, 11, 12 and 4, 9, 11. Read with the main list. | [[M-07]]
+Termination, suspension, resignation rows | From an older question table. Use with care. | [[M-04]]
+Construction, possession and handing-over rows | From an older question table. Use with care. | [[M-07]]
 Self against opponent in court | An older reading; the 12th CSL row is the main rule. | [[M-09]]
-Punarpoo age | "About 32.5" against "after 33". | [[D-01]]
-Punarpoo rule 7, sub-lord version | Under Sir's research; not released. | [[D-02]]
-Temperament leaving two candidates | Separate by dated events. | [[D-04]]
 Cross-rules | An older layer; ranks below the main order. | [[C-03]]
-Period lord retrograde at the Prashna, birth chart not known | The Prashna stands in as the birth chart. Say that the reading assumes this. | [[T-02]]
+Ruling Planets and the day-level table | Kept for study. Not used to fix a window. | [[C-06]] [[C-07]]
+Temperament leaving two candidates | Separate by dated events. | [[D-04]]
 Fortuna in a rotated chart | Not stated as a rule. | [[P-08]]
 
 F 
@@ -1668,30 +1647,31 @@ F
 @B-02 | back | About this guide | What it is, where it comes from and what changed.
 T -
 What it is | A study aid for a beginner in KP astrology, with a home page, a question finder, an equation finder, search and pop-ups.
-Edition | Public edition, Draft v0.5 · 30 Nov 2026. A final edition is planned.
+Edition | Public edition, Draft v0.8 · 25 Dec 2026. A final edition is planned.
 Acknowledgement | Prepared from the teachings of Prof. Krish Murali Eswar Sir and his reference material, built on more than 20 years of experience.
 Prepared with | The support of Claude AI, which helped compile, check and lay out the pages.
 Accuracy | Prepared as accurately as possible. For the full reference, case studies and FAQs, always refer to https://www.kpastro.ai/.
-Not the final word | Sir's teaching is. Where this guide and his teaching differ, his teaching wins.
+Not the final word | The teaching it is prepared from is. Where this guide and that teaching differ, the teaching wins.
 
-# New in v0.5
-T Page | What is new
-[[T-01]] | Prashna timing: from the Moon, top-down, the first Antara that qualifies.
-[[T-02]] | The retrograde gate for period lords and their star lords.
-[[T-03]] | Aspects between period lords: the angles, the orb and how to use them.
-[[T-04]] | Retrograde calendar for Mercury, Venus, Mars, Jupiter and Saturn, 2026 to 2030.
-[[P-08]] | Reading a rotated chart: what changes and what does not.
-[[Q-00]] | The question finder, regrouped by life area and written the way a client asks.
-[[C-04]] | Levels per lord: Bhukti and Antara only at L1 or L2; only the running lords.
-[[M-10]] | Cure against control; which stars to read for the part of the body.
-Layout | A beginner's path on the home page, a Timing group, tables that scroll on a phone.
+# New in v0.6 to v0.8
+T Page | What changed
+[[T-03]], [[C-05]] | Only the major angles are graded. Two malefics in a bad aspect are held in check.
+[[L-11]] | Rahu or Ketu as the CSL: the order of four steps; the sign lord added by hand.
+[[M-01]] to [[M-03]] | The sure denial and its one exception. Divorce, how many marriages. Children: denial, difficulty, adoption.
+[[M-04]] to [[M-06]] | Job and career lists. School, college and doctorate each on its own cusp.
+[[M-07]] to [[M-10]] | Vehicle, sale and loan. Travel, settling and visa. Wealth is 2, 6, 11. Court, surgery, treatment.
+[[C-04]], [[T-01]], [[T-02]] | Levels for every period lord. L1 wins over L2. No birth chart: say both ways.
+[[C-01]], [[C-06]], [[C-07]] | The periods time the event. Ruling Planets and the day table are kept for study.
+[[Q-00]], [[E-01]], [[B-01]] | Rows brought in line; the open-points register rebuilt.
+[[D-06]], [[C-10]], [[P-06]] | The span of life and the gravest questions are not covered here; the reader is sent to the course notes.
+P v0.5 (30 Nov 2026) added the Timing group, the retrograde calendar, the rotated chart and the regrouped question finder.
 
 F 
 
 </script>
 <script>
 (function(){
-var VERSION='Draft v0.5 · 30 Nov 2026';var EDITION='Public edition';var PUB=true;
+var VERSION='Draft v0.8 · 25 Dec 2026';var EDITION='Public edition';var PUB=true;
 var REFER='These pages are prepared as accurately as possible. For the full reference, case studies and FAQs, always refer to <a href="https://www.kpastro.ai/" target="_blank" rel="noopener">https://www.kpastro.ai/</a>.';
 var CREDIT_TOP='Prepared from the teachings of Prof. Krish Murali Eswar Sir';var CREDIT_SUB='and his reference material, built on more than 20 years of experience';
 var CREDIT='Acknowledgement: prepared from the teachings of Prof. Krish Murali Eswar Sir and his reference material, built on more than 20 years of experience. Compiled with the support of Claude AI.';
@@ -1719,8 +1699,6 @@ var TERMS=[
 ['barren signs','Aries, Gemini, Leo, Virgo.'],
 ['barren sign','Aries, Gemini, Leo, Virgo are the barren signs.'],
 ['fruitful star','A star whose lord signifies the matter\'s good houses. Used for the Sun–Moon timing table.'],
-['Maraka','Houses 2 and 7.'],
-['Badhaka','11th, 9th or 7th, for a movable, fixed or dual Lagna.'],
 ['Punarpoo','A Moon–Saturn link that delays marriage until about 33 unless the Sun cancels it.'],
 ['oddity','An out-of-the-ordinary love or marriage, shown by Saturn on the CSL.'],
 ['duality','A Mercury or Jupiter signature on the CSL. Needed for a second marriage.'],
@@ -1760,7 +1738,7 @@ var pages=[],byId={};
   else if('#PCOF'.indexOf(c)>=0&&(s.charAt(1)===' '||s==='F')){p.b.push({t:c,x:rest})}
  });
 })();
-var ORDER=pages.map(function(p){return p.id});var TIGHT={"L-02": 0.97, "M-10": 0.94, "P-06": 0.94, "P-08": 0.97, "T-01": 0.97, "C-04": 0.97, "B-01": 0.85, "B-02": 0.97};
+var ORDER=pages.map(function(p){return p.id});var TIGHT={"L-02": 0.97, "M-10": 0.88, "P-06": 0.91, "P-08": 0.97, "T-01": 0.97, "C-04": 0.91, "B-01": 0.82, "B-02": 0.88, "M-02": 0.97};
 
 // ---------- render ----------
 function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
@@ -1813,7 +1791,7 @@ function homeHtml(){
  '<a class="door" href="#T-04"><b>Is the planet retrograde?</b><span>Retrograde and direct dates for five planets, 2026 to 2030.</span></a>'+
  '<a class="door" href="#B-01"><b>What is still open?</b><span>Every unsettled point in one register.</span></a></div>';
  GROUPS.forEach(function(g){var gp=pages.filter(function(p){return p.g===g[0]});h+='<h2>'+g[1]+'<span class="n">'+gp.length+' pages</span></h2><div>'+gp.map(function(p){return '<a class="chip" href="#'+p.id+'"><b style="color:var(--teal);margin-right:6px">'+p.id+'</b>'+esc(p.title.split(':')[0])+'</a>'}).join('')+'</div>'});
- h+='<div class="src">'+pages.length+' pages. Tap a dotted word for its meaning. Each page can be downloaded alone or with the pages it leads to.<div class="credit2">'+CREDIT+'</div><div class="refer">'+REFER+'</div><div class="rider">'+RIDER+'</div></div>';
+ h+='<div class="src">'+pages.length+' pages. Tap a dotted word for its meaning. Each page can be downloaded alone or with the pages it leads to.<div class="credit2">'+CREDIT+'</div><div class="refer">'+REFER+'</div><div class="rider">'+RIDER+'</div><div class="rider visits">'+(window.KPVISITS?'Visits to this guide: '+window.KPVISITS:'')+'</div></div>';
  return h;
 }
 // ---------- search ----------
@@ -1876,4 +1854,9 @@ document.addEventListener('click',function(e){
 var topBtn=document.getElementById('topBtn');window.addEventListener('scroll',function(){topBtn.style.display=window.scrollY>500?'block':'none'});
 show();
 })();
-</script></body></html>
+</script>
+<script>window.goatcounter={path:function(p){return location.pathname}};</script>
+<script data-goatcounter="https://sureshtumu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>(function(){try{if(location.protocol.indexOf('http')!==0)return;var x=new XMLHttpRequest();x.open('GET','https://sureshtumu.goatcounter.com/counter/'+encodeURIComponent(location.pathname)+'.json');x.onload=function(){try{if(x.status!==200)return;var c=JSON.parse(x.responseText).count;if(!c)return;window.KPVISITS=c;var e=document.querySelectorAll('.visits');for(var i=0;i<e.length;i++)e[i].textContent='Visits to this guide: '+c}catch(z){}};x.send()}catch(z){}})();</script>
+</body></html>
+
